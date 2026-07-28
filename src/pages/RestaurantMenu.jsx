@@ -11,7 +11,7 @@ export default function RestaurantMenu() {
 
   useEffect(() => {
     async function fetchData() {
-      const swiggyAPI = `/mapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=28.7040592&lng=77.10249019999999&restaurantId=${id}`;
+      const swiggyAPI = `https://cors-anywhere.herokuapp.com/https://www.swiggy.com/mapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=28.7040592&lng=77.10249019999999&restaurantId=${id}`;
       const response = await fetch(swiggyAPI);
       const data = await response.json();
       const tempData =
